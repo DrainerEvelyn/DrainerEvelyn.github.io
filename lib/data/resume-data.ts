@@ -69,7 +69,7 @@ export const resumeData: ResumeData = {
     abouts: [
       "Software Development Engineer Intern at UW-Madison, SSEC",
       "Research Assistant at UR GIDS-AI",
-      "I love running, bouldering, and EDM!",
+      "I love running, calisthenics, and EDM!",
     ],
   },
 
@@ -110,7 +110,7 @@ export const resumeData: ResumeData = {
       location: "Madison, WI",
       period: "May 2026 – Present",
       description: [
-        "🛰️ GIS Satellite Imagery Dev & NASA STELLA Spectrometers",
+        "🛰️ Satellite Tracker Dev & NASA STELLA Spectrometers",
       ],
       technologies: ["React", "Next.js", "C#", "CircuitPy", "JavaScript/TypeScript"],
       logo: "/logos/uw-madison.png",
